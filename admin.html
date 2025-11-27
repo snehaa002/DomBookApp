@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Book Management App - Admin</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="link" href="index.html">Home</a>
+    <h2>Admin - Book Management</h2>
+  </header>
+
+  <main class="container">
+    <section class="form-section">
+      <form id="book-form" class="book-form">
+        <div class="field">
+          <label for="title">Title</label>
+          <input id="title" name="title" type="text" required />
+        </div>
+
+        <div class="field">
+          <label for="author">Author</label>
+          <input id="author" name="author" type="text" required />
+        </div>
+
+        <div class="field">
+          <label for="category">Category</label>
+          <select id="category" name="category" required>
+            <option value="Fiction">Fiction</option>
+            <option value="Comedy">Comedy</option>
+            <option value="Technical">Technical</option>
+          </select>
+        </div>
+
+        <div class="actions">
+          <button class="btn" type="submit">Add Book</button>
+        </div>
+      </form>
+
+      <div class="controls">
+        <div class="control-group">
+          <button id="sort-asc" class="btn small">Sort A → Z</button>
+          <button id="sort-desc" class="btn small">Sort Z → A</button>
+        </div>
+
+        <div class="control-group">
+          <label for="filter">Filter:</label>
+          <select id="filter">
+            <option value="All">All</option>
+            <option value="Fiction">Fiction</option>
+            <option value="Comedy">Comedy</option>
+            <option value="Technical">Technical</option>
+          </select>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div id="books-grid" class="grid center"></div>
+    </section>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>
